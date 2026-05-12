@@ -8,3 +8,6 @@ function deleteTask(task){
 function addTask(task){
    console.log("New task:", task);
 }
+function addTask(task){
+   console.log("Task successfully added:", task);
+}
